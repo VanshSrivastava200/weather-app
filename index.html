@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.jpg">
+</head>
+<body>
+    <div class="maincontainer">
+        <h2 class="title">CHECK WEATHER</h2>
+        <div class="fetch">
+            <button id="button">FETCH AUTOMATICALLY</button>
+            <form id="submit" >
+            <input id="city" spellcheck="false" type="text" placeholder="ENTER LOCATION">
+            <button id="search"><img class="sb" src="search (1).png" alt="search"></button>
+        </div>
+    </div>
+    <div class="maincontainer2">
+        <div class="weather">
+            <div class="location">
+                <div class="lil"><img class="li" src="marker (1).png" alt="location"><div class="loc">Yalahanka,Karnataka</div></div>
+                <div class="time">12:35</div>
+            </div>
+            <div class="h2">WEATHER</div>
+            <div class="specs">
+                <div class="tempmain">21.4°C</div>
+                
+                <div class="description">
+                    <div class="tempf">Feels Like 22.4°C</div>
+                    <div class="desc">Partly Cloudy</div>
+                </div>
+                <img class="imaged" src="116.webp" alt="img">
+            </div>
+            <div class="meta">
+                <div class="humidity">Humidity : 94%</div>
+                <div class="wind">Wind : 13.7kmph</div>
+                <div class="cloud">Clound Cover : 75%</div>
+                <div class="visi">Visibility : 6km</div>
+                <div class="precip">Precipitation : 5mm</div>
+            </div>
+        </div>
+        <hr class="hr">
+        <div class="aqi">
+            <h2 class="airq">AIR QUALITY</h2>
+            <div class="index">US EPA Index : 2</div>
+            <div class="ozone">Ozone : 34</div>
+            <div class="uv">UV Index: 35.5</div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
